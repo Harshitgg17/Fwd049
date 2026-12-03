@@ -170,7 +170,9 @@
 
   <label style="font-size: 27px; display: block; margin-top:25px; font-weight:bold;"> Write Your Doubt </label>
 <textarea
-placeholder="Explain Your Doubt here........" style="height:170px; width:100%; margin-top:10px;font-size:25px;">
+    id="doubtText"
+    placeholder="Explain Your Doubt here........"
+    style="height:170px; width:100%; margin-top:10px;font-size:25px;">
 </textarea>
 
 <label style="font-size: 27px; display: block; margin-top:25px; font-weight:bold;"> Upload image </label>
@@ -179,9 +181,8 @@ placeholder="Explain Your Doubt here........" style="height:170px; width:100%; m
 <p style="color:#6b7280;margin-bottom: 20px;;"> Upload an Image of your Question</p>
 <input type="file" accept="image" style="margin-bottom:60px;">
 </div>
-
-<button id="postdoubtbtn">
-🚀 Post My Doubt
+<button type="button" id="postdoubtbtn">
+    🚀 Post My Doubt
 </button>
 </div>
 </section>
@@ -239,20 +240,29 @@ placeholder="Explain Your Doubt here........" style="height:170px; width:100%; m
 
 
 
+<iframe
+    name="hiddenFrame"
+    id="hiddenFrame"
+    style="display:none;">
+</iframe>
 
+<form
+    id="sheetForm"
+    method="POST"
+    target="hiddenFrame"
+    style="display:none;">
 
+    <input type="hidden" name="category" id="sheetCategory">
 
+    <input type="hidden" name="subject" id="sheetSubject">
 
+    <input type="hidden" name="question" id="sheetQuestion">
 
-
-
-
-
-
-
-
-
+</form>
 
 <script src="script.js"></script>
+
+
+
 </body>
 </html>
